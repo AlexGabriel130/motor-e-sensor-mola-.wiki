@@ -48,6 +48,7 @@ void loop()
 {
   if(digitalRead(botao1)){
     //sentido horario
+
     //Motor 1
     analogWrite(motorA, 127);
     digitalWrite(motorB, LOW);
@@ -64,6 +65,7 @@ void loop()
   
   if(digitalRead(botao2)){
     //sentido anti-horario
+
     //Motor 1
     analogWrite(motorA,127);
     digitalWrite(motorB,HIGH);
@@ -80,6 +82,7 @@ void loop()
   
   if(digitalRead(botao3)){
     //Parar os motores
+
     //Motor 1
     analogWrite(motorA,0);
     digitalWrite(motorB,LOW);
